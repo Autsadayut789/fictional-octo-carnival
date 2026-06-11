@@ -1,0 +1,3 @@
+10-02-2025 18:47:40 [Information] ***Logging Started***
+10-02-2025 18:47:40 [Information] Billing | Connected
+10-02-2025 18:47:40 [Information] OneTime purchase: False | Subscription purchase: False
